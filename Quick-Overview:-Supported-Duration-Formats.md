@@ -1,5 +1,7 @@
 The application provides a flexible time parser that understands both technical and natural language inputs. You can use these formats wherever a time duration is required.
 
+ℹ️ Negative values are not supported (yet)!
+
 ## Standard Duration Format
 
 This format is best for precise, structured input. It follows the pattern: `[days.]HH:mm:ss[.milliseconds]`
