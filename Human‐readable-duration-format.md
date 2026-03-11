@@ -1,5 +1,8 @@
 ## Units & Their Aliases
 
+All the following listed units can be prefixed with a minus ('-') to define a negative value.  
+It should be noted that the minus sign must be in the first position in the string to be parsed.
+
 | Unit         | Suffixes (case-insensitive)         | Supports Decimals?   |
 | ------------ | ----------------------------------- | -------------------- |
 | Days         | `d`, `day`, `days`                  | ✅ Yes               |
@@ -13,7 +16,7 @@
 All units are **optional**, but the order is **fixed** and must be:
 
 ```
-[days] [hours] [minutes] [seconds] [milliseconds]
+[-] [ [days] | [hours] | [minutes] | [seconds] | [milliseconds] ]
 ```
 
 This means any of the following **31 non-empty subsets** (maintaining order) are valid:
@@ -63,3 +66,4 @@ This means any of the following **31 non-empty subsets** (maintaining order) are
 - **Values can roll over** into larger units (e.g. `65s` → 1 minute 5 seconds, `25h` → 1 day 1 hour).
 - **Milliseconds only accept integers** — `2.5ms` is invalid.
 - The input is **case-insensitive** (`3S`, `3 Hours`, `5 MIN` all work).
+- **Negative** values (e.g. `-3s`, `-2h 30min 5s`)
