@@ -52,5 +52,5 @@ This format is ideal for quick CLI input. You can mix and match units using full
 - `1.5 hours`
 - `100ms`
 - `2days 4h 15m 30s`
-- -1m
-- -1m 13s
+- `-1m`
+- `-1m 13s`
